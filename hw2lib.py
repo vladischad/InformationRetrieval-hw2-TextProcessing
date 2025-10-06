@@ -82,7 +82,7 @@ def reciprocal_rank(docs, rels):
 def search(query, search_fn):
     results = cacm_search(query, search_fn)
     sorted = list(results.keys())
-    sorted.sort(key=lambda x: results[x])
+    sorted.sort(key=lambda x: results[x], reverse=True)
     return sorted
 
 def eval(search_fn):
