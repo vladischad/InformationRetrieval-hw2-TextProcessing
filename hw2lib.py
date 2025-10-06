@@ -2,7 +2,7 @@ import os
 from pathlib import Path
 import regex
 
-DIR_DATASETS="../../datasets"
+DIR_DATASETS="Users\vladm\OneDrive\Desktop\CS437 - Intro to Information Retrieval\homeworks\InformationRetrieval-hw2-TextProcessing/datasets"
 
 cacm_test_queries = [ 
     ('Parallel languages languages for parallel computation', 10),
